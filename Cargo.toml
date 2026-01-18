@@ -1,0 +1,51 @@
+[package]
+name = "ronin-cnc"
+version = "0.1.0"
+edition = "2021"
+description = "Command & Conquer: Red Alert"
+license = "GPL-3.0"
+
+[lib]
+name = "ronin_cnc"
+crate-type = ["rlib", "staticlib", "cdylib"]
+
+[[bin]]
+name = "ra"
+path = "src/bin/ra.rs"
+
+[dependencies]
+# Will add more as we progress through phases
+log = "0.4"
+env_logger = "0.11"
+
+# Phase 2: macOS application bundle support
+dirs = "5.0"
+
+# Phase 1.3: Rust window (winit)
+winit = "0.29"
+raw-window-handle = "0.6"
+
+# Phase 1.5: GPU rendering (wgpu/Metal)
+wgpu = "0.19"
+pollster = "0.3"
+bytemuck = { version = "1.14", features = ["derive"] }
+
+# Phase 1.6: Rust audio (cpal/CoreAudio)
+cpal = "0.15"
+parking_lot = "0.12"
+
+[build-dependencies]
+cc = "1.0"
+cmake = "0.1"
+
+# Phase 2: macOS Application Bundle Configuration
+[package.metadata.bundle]
+name = "Ronin Red Alert"
+identifier = "com.ronin.redalert"
+icon = ["resources/AppIcon.icns"]
+version = "1.0.0"
+copyright = "Copyright 2025"
+category = "Game"
+short_description = "Command & Conquer Red Alert reimplementation"
+osx_minimum_system_version = "11.0"
+resources = ["gamedata/ra"]

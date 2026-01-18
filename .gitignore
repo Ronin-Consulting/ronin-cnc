@@ -1,0 +1,21 @@
+/build/
+/build.*/
+
+# Rust
+/target/
+Cargo.lock
+
+# MIX file workspace (extracted/modified game assets)
+/mix_workspace/
+
+# Game data files (must be supplied by the developer)
+gamedata/ra/*.MIX
+gamedata/ra/*.mix
+gamedata/ra/*.INI
+gamedata/ra/*.PAL
+
+# IDE
+*.iml
+
+# macOS
+.DS_Store

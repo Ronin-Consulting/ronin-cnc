@@ -1,7 +1,7 @@
 
-# Command & Conquer: Red Alert — Ronin Consulting Port
+# Command & Conquer: Red Alert — [Ronin Consulting](https://www.ronin.consulting) Port
 
-A cross-platform port of Command & Conquer: Red Alert for macOS (and Linux), by [Ronin Consulting](https://github.com/roninconsulting). Based on the [original source code](https://github.com/electronicarts/CnC_Remastered_Collection) released by Electronic Arts under the GPL v3 license.
+A cross-platform port of Command & Conquer: Red Alert for macOS (and Linux), by [Ronin Consulting](https://www.ronin.consulting). Based on the [original source code](https://github.com/electronicarts/CnC_Remastered_Collection) released by Electronic Arts under the GPL v3 license.
 
 ## What Is This?
 

@@ -20,7 +20,6 @@ This fork is an active port that replaces the Windows/DOS platform layer with a 
 ### Platform Changes
 
 - **Removed dependencies** on DirectX 5, DirectX Media 5.1, GCL, and HMI SOS
-- **Removed SDL2 dependency** — Initially used as an interim layer, replaced entirely by native Rust crates
 - **Replaced x86 assembly** (TASM) with portable C++ equivalents (`2keyfbuf.cpp`, `winasm.cpp`)
 - **Platform stubs** (`compatstubs.cpp`, `nondosstub.cpp`, `winstub.cpp`) abstract away Win32/DOS calls
 - **Preprocessor portability** via `PORTABLE=1` define enables cross-platform code paths throughout the codebase
